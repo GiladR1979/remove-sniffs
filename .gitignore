@@ -1,0 +1,13 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+*.mp4
+!demo/before-and-after.mp4
+*.mov
+*.mkv
+*.wav
+*.f32
+*.pcm
+*.zip
+edits*.json

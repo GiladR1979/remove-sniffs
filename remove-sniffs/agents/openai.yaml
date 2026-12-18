@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remove Sniffs"
+  short_description: "Remove nasal sniffs from spoken videos"
+  default_prompt: "Use $remove-sniffs to remove nasal sniffs from this recording while preserving speech and sync."
